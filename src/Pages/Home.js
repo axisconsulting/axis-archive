@@ -33,12 +33,12 @@ function Home() {
                <div className="grid-rows-3 grid gap-[0.8rem] min-w-fit max-h-lvh">
                   <IconContainer
                      Icon={IoIosCheckmark}
-                     Text={"63 Projects"}
+                     Text={"70+ Projects"}
                      clickTo=""></IconContainer>
 
                   <IconContainer
                      Icon={MdOutlinePeopleAlt}
-                     Text={"200 Consultants"}
+                     Text={"268 Alumni"}
                      clickTo=""></IconContainer>
 
                   <IconContainer
@@ -50,17 +50,17 @@ function Home() {
                <div className="grid-rows-3 grid gap-[0.8rem] min-w-fit max-h-lvh">
                   <IconContainer
                      Icon={BsPaperclip}
-                     Text={"100% Retention"}
+                     Text={"200+ Students Engaged"}
                      clickTo=""></IconContainer>
 
                   <IconContainer
                      Icon={FaRegHeart}
-                     Text={"100% Satisfaction"}
+                     Text={"96% Satisfaction"}
                      clickTo=""></IconContainer>
 
                   <IconContainer
                      Icon={FaRegStickyNote}
-                     Text={"100% Recommendation"}
+                     Text={"98% Implementation"}
                      clickTo=""></IconContainer>
                </div>
             </section>

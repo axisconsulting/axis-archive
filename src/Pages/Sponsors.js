@@ -5,7 +5,7 @@ import clientImage from "../assets/images/Clients.png";
 import ClientContent from "../Components/ClientContent";
 
 /* Client Images*/
-import EY from "../assets/images/ernstandyoung_logo.png";
+import EY from "../assets/images/sponsors/ernstandyoung_logo.png";
 
 function Sponsors() {
    return (
