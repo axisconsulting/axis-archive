@@ -20,7 +20,7 @@ const OdysseyMentorship = () => {
             <ImageContainer
                Header={"Asynchronous Curriculum"}
                Body={
-                  "Market research on the field of HR analytics, market trends in HR and finance interactions."
+                  "Learn about consulting, project management, networking, and more with an experienced industry mentor"
                }
                CTA={"Start your Odyssey Journey"}
                Image={odyssey_2}
