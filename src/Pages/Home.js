@@ -18,6 +18,7 @@ import WCKCF from "../assets/images/WCKCF.png";
 import ImageContainer from "../Components/ImageContainer";
 import IconContainer from "../Components/IconContainer";
 import Title from "../Components/Title";
+import OdysseyMentorship from "../Components/OdysseyMentorship";
 
 function Home() {
    return (
@@ -65,13 +66,15 @@ function Home() {
                </div>
             </section>
 
+            <OdysseyMentorship />
+
             <section className="w-[100%] m-auto text-center flex flex-col gap-[1rem] lg:gap-[3rem]">
                <h3> Our Engagements </h3>
                <div className="flex flex-col lg:flex-row gap-[1rem]">
                   <ImageContainer
                      Header={"Visier"}
                      Body={
-                        "Market research on the field of HR analytics, market trends in HR an dfinance interactions."
+                        "Market research on the field of HR analytics, market trends in HR and finance interactions."
                      }
                      CTA={"More information on the client"}
                      Image={Visier}
