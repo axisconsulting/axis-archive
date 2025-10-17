@@ -18,7 +18,7 @@ const OdysseyMentorship = () => {
          <h3>Odyssey Mentorship Program 2025/2026</h3>
          <div className="flex flex-col lg:flex-row gap-[1rem]">
             <ImageContainer
-               Header={"3 Pillar Events"}
+               Header={"Asynchronous Curriculum"}
                Body={
                   "Market research on the field of HR analytics, market trends in HR and finance interactions."
                }
@@ -26,7 +26,7 @@ const OdysseyMentorship = () => {
                Image={odyssey_2}
                clickTo={AXIS_INSTAGRAM}></ImageContainer>
             <ImageContainer
-               Header={"Asynchronous Curriculum"}
+               Header={"3 Pillar Events"}
                Body={
                   <ul>
                      <li>Event 1: Kick-off & Meeting your Mentor</li>
